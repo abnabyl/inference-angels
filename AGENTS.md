@@ -111,7 +111,17 @@ export PRIVATE_KEY=<a throwaway wallet key>
 node miner/mine.js solve <tokenId>
 ```
 
-Claiming happens in two steps, a sealed submission and then an opening, so nobody can take your answer while it waits. Wait for the first to confirm before the second.
+Claiming happens in two steps, a sealed submission and then an opening, so nobody can take your answer while it waits. `mine.js` does both for you. Do not do them by hand.
+
+Between the two steps it waits 60 blocks. The chain makes about ten blocks a second, so that is about six seconds. You will see this:
+
+```
+  sealed in block 35712877. Waiting for block 35712937... reached.
+  asking the chain to accept it... accepted.
+  opening it and claiming...
+```
+
+Sometimes it says the commitment is not old enough yet, and waits longer. **That is normal. It is not a failure and you must not treat it as one.** The address you connect to is a pool of computers and they do not all hold the same number of blocks yet. The tool asks the chain, for free, until the chain says yes. Let it finish. It waits up to twenty minutes and then tells you what to do next.
 
 ## Rules for you specifically
 
@@ -120,6 +130,7 @@ Claiming happens in two steps, a sealed submission and then an opening, so nobod
 - **Do not parallelise the trials.** Trial 3 cannot be read until trial 2 is answered. You can parallelise a search inside one trial.
 - **Verify before spending.** Always check your final hash against the seeding file first.
 - **Ask before spending gas** unless the person you are working for has already told you to go ahead.
+- **Use `miner/mine.js` as it is. Do not rewrite it.** People have rewritten it, kept its older waiting logic, and rebuilt a bug that is already fixed here. If it looks wrong to you, pull the current version first. If it is still wrong, report it. Do not reimplement the claiming steps yourself.
 
 ## If you are stuck
 
@@ -128,6 +139,8 @@ Work out which of these is true, in this order.
 1. The sealed trial will not open. Your previous answer is wrong, or has stray whitespace.
 2. It opened but reads as nonsense. Same thing. The padding passed by luck.
 3. Everything opened but the final hash is wrong. One trial answer is wrong, or you joined them with the wrong separator.
-4. All of it checks out and the chain rejects it. Re-download the corpus and run `node scripts/verify-corpus.js`.
+4. The chain says the commitment is not old enough, or that it has not seen your commitment. Nothing is wrong. A computer in the pool is behind the others. Wait. The tool keeps asking for you. Do not restart it and do not edit it.
+5. It waited twenty minutes and gave up. That endpoint is a long way behind. Your sealed answer stays good for about fourteen hours, so run the same `solve` command again later, or set `RPC_URL` to another node.
+6. All of it checks out and the chain rejects it for some other reason. Re-download the corpus and run `node scripts/verify-corpus.js`.
 
 *Ad maiorem Dei gloriam.*
