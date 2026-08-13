@@ -89,7 +89,21 @@ builds the final submission.
 Then it claims in two steps:
 
 1. It sends a **sealed copy** of your answer, tied to your wallet address.
-2. After a short wait, it opens the seal.
+2. It waits 60 blocks, then opens the seal.
+
+While it waits you will see lines like this:
+
+```
+  sealed in block 35657482. Waiting for block 35657542... reached.
+  asking the chain to accept it... accepted.
+  opening it and claiming...
+```
+
+Sometimes it says the commitment is not old enough yet, and waits longer. That
+is normal and it is not an error. The address you connect to is not one computer.
+It is a pool of them, and they do not all hold the same number of blocks yet. The
+tool asks the chain, for free, until the chain says yes. Then it sends the claim
+once. Let it wait.
 
 That two-step is there so nobody watching the network can grab your answer while
 it is travelling. Somebody who copies your revealed answer still has to commit
@@ -122,6 +136,9 @@ picture and the details live on the blockchain, not on any server of ours.
 | `this command needs the ethers library` | the library is not installed | run `npm install` in this folder |
 | `no corpus/v3/deploy.json` | you have an old copy of this repository | pull the current one |
 | the claim step waits a long time | public networks make blocks on their own schedule | wait. Nothing is wrong |
+| `the commitment is not old enough yet` | a computer in the pool is behind the others | wait. The tool keeps asking for you |
+| `the node has not seen your commitment yet` | the same thing, earlier in the wait | wait |
+| it gave up after twenty minutes | that endpoint is a long way behind | your sealed answer is still good for about 14 hours. Run the same solve command again, or set `RPC_URL` to another node |
 | `already claimed` | somebody landed the transaction first | every puzzle is public from day one. Pick another angel |
 
 ---

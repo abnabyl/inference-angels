@@ -152,6 +152,112 @@ async function cmdCheck(tokenId, flags) {
   }
 }
 
+// ---------------------------------------------------------------------------
+// The reveal, and why it takes this much care.
+//
+// Robinhood Chain makes about ten blocks a second, so the sixty-block wait is
+// roughly six seconds. The public address is not one node. It is a pool of
+// them, and they do not all sit at the same height. eth_blockNumber can be
+// answered by a node that is current while the reveal is checked by a node that
+// is behind, and the node that is behind sees a commitment that is not old
+// enough yet and refuses it.
+//
+// So the reveal is never sent on a guess. A plain call is free, spends no gas,
+// and asks the chain the same question the real transaction asks. Ask with the
+// free call until the chain says yes, then send once.
+//
+// Waiting is safe. The commitment stays good for commitMaxBlocks, which is
+// 500,000 blocks on this chain, or about fourteen hours. Nobody can take the
+// answer while it waits, because what is on chain is only its hash.
+// ---------------------------------------------------------------------------
+
+// The contract's own errors, by selector, in words a person can act on.
+// "stop" means the answer will never be accepted, so say why and quit.
+// "wait" means a node is behind and will catch up, so keep asking.
+const REVERTS = {
+  "0x99b0f4c3": ["wait", "the node says the commitment is not old enough yet"],
+  "0x90aa3c61": ["wait", "the node has not seen your commitment yet"],
+  "0xa13644b8": ["stop", "the commitment expired. Run solve again"],
+  "0xddefae28": ["stop", "this angel is already claimed"],
+  "0x2fac5114": ["stop", "the answer does not match the sealed one"],
+  "0xbfec5558": ["stop", "that exact commitment is already on chain"],
+  "0x1bee0d5a": ["stop", "the mine is not open for claiming yet"],
+  "0x7bece0b3": ["stop", "that is not a token id between 1 and 7777"],
+};
+
+// Pull the revert selector out of whatever shape the node answered with.
+// Read the structured fields first. Only fall back to the text, and there match
+// the revert data itself, never the transaction bytes that sit beside it in the
+// same string.
+function selectorOf(e) {
+  for (const v of [e?.data, e?.info?.error?.data, e?.error?.data]) {
+    const s = typeof v === "string" ? v : v?.data;
+    if (typeof s === "string" && /^0x[0-9a-fA-F]{8}/.test(s)) return s.slice(0, 10).toLowerCase();
+  }
+  const m = String(e?.message ?? "").match(/(?:^|[\s(,])data="(0x[0-9a-fA-F]{8})/);
+  return m ? m[1].toLowerCase() : null;
+}
+
+async function reveal(ia, provider, { tokenId, answerBytes, salt, cb }) {
+  const minAge = Number(await ia.commitMinBlocks());
+  const local = /localhost|127\.0\.0\.1|\[::1\]/.test(RPC);
+  const target = cb + minAge;
+
+  process.stdout.write(`  sealed in block ${cb}. Waiting for block ${target}... `);
+  for (;;) {
+    if (Number(await provider.getBlockNumber()) >= target) break;
+    // Only a local chain needs a nudge to make a block. anvil_mine is a method a
+    // public endpoint does not have, and enough unknown methods earns a rate
+    // limit, so it is never sent to one.
+    if (local) await provider.send("anvil_mine", ["0x1"]).catch(() => {});
+    await new Promise((r) => setTimeout(r, local ? 100 : 500));
+  }
+  console.log("reached.");
+
+  // Free calls until one passes. A call spends no gas and asks the chain exactly
+  // what the real transaction asks, so this costs nothing but time.
+  const DEADLINE = Date.now() + 20 * 60 * 1000;
+  const MAX_ODD = 12; // give up on errors we cannot read, but not on the first one
+  let odd = 0, said = null;
+  process.stdout.write("  asking the chain to accept it... ");
+  for (let tick = 0; ; tick++) {
+    try {
+      await ia.mint.staticCall(tokenId, answerBytes, salt);
+      break;
+    } catch (e) {
+      const known = REVERTS[selectorOf(e)];
+      if (known?.[0] === "stop") throw new Error(known[1]);
+      // Anything we cannot read is treated as the endpoint having a bad moment:
+      // a rate limit, a dropped connection, a reply with no revert data. Those
+      // pass. Do not let one of them throw away a solved puzzle, but do not loop
+      // on them forever either.
+      if (!known && ++odd > MAX_ODD) throw e;
+      if (Date.now() > DEADLINE)
+        throw new Error(
+          `${known ? known[1] : "the endpoint kept failing"}, and it has for twenty minutes.\n` +
+          `       Nothing is lost. Your commitment is in block ${cb} and stays good for about fourteen hours.\n` +
+          `       Run the same solve command again later, or set RPC_URL to another node.`
+        );
+      if (known && known[1] !== said) { // say it once, not once per try
+        said = known[1];
+        const now = await provider.getBlockNumber().catch(() => null);
+        console.log(`\n  ${known[1]}.`);
+        // If the head is already past the block we need, the head is not the
+        // problem: another node behind it is answering the read.
+        console.log(now === null ? `    it needs block ${target}.`
+          : now >= target ? `    the front of the chain is at ${now}, past the ${target} this needs, so a node behind the front is answering.`
+          : `    it needs block ${target} and the chain is at ${now}.`);
+        process.stdout.write("    waiting for it to catch up... ");
+      }
+      // Ask often at first, then settle to once every five seconds.
+      await new Promise((r) => setTimeout(r, Math.min(5000, 500 * 2 ** Math.min(tick, 4))));
+    }
+  }
+  console.log("accepted.");
+  console.log("  opening it and claiming...");
+  return await (await ia.mint(tokenId, answerBytes, salt)).wait();
+}
+
 async function cmdSolve(tokenId, flags) {
   if (!process.env.PRIVATE_KEY) throw new Error("set PRIVATE_KEY to a throwaway wallet");
   const { Contract, JsonRpcProvider, Wallet, keccak256, AbiCoder, toUtf8Bytes, hexlify, randomBytes } = await eth();
@@ -182,38 +288,18 @@ async function cmdSolve(tokenId, flags) {
     AbiCoder.defaultAbiCoder().encode(["address", "uint256", "bytes32", "bytes"], [wallet.address, tokenId, salt, answerBytes])
   );
   console.log("  sealing your answer on-chain...");
-  await (await ia.commit(commitment)).wait();
-  const minAge = Number(await ia.commitMinBlocks());
-  const cb = Number(await ia.commitBlock(commitment));
-  // Wait past the minimum, not exactly to it. Public endpoints sit behind a pool
-  // of nodes at slightly different heights: eth_blockNumber can answer from one
-  // that is ahead while estimateGas runs on one that is behind, which then sees
-  // the commitment as too young and reverts. A few blocks of margin costs
-  // seconds and removes the race.
-  const MARGIN = 3;
-  process.stdout.write(`  waiting ${minAge} blocks (plus ${MARGIN} for safety)... `);
-  let stalls = 0;
-  for (;;) {
-    if ((await provider.getBlockNumber()) >= cb + minAge + MARGIN) break;
-    await new Promise((r) => setTimeout(r, 500));
-    if (++stalls % 6 === 0) await provider.send("anvil_mine", ["0x1"]).catch(() => {});
-  }
-  console.log("opening it and claiming...");
-  // And if a lagging node still refuses, wait and ask again. The commitment is
-  // already on chain and stays good for commitMaxBlocks, so retrying is free.
-  const TOO_YOUNG = "0x99b0f4c3";
-  let rc;
-  for (let attempt = 1; ; attempt++) {
-    try {
-      rc = await (await ia.mint(tokenId, answerBytes, salt)).wait();
-      break;
-    } catch (e) {
-      const tooYoung = String(e?.data ?? e?.info?.error?.data ?? "").startsWith(TOO_YOUNG);
-      if (!tooYoung || attempt >= 10) throw e;
-      console.log(`  the node still calls the commitment too young (try ${attempt}). Waiting 5s...`);
-      await new Promise((r) => setTimeout(r, 5000));
-    }
-  }
+  const commitRc = await (await ia.commit(commitment)).wait();
+  // Take the commitment's block from its own receipt.
+  //
+  // This used to read commitBlock(commitment) back off the chain instead. That
+  // read can be answered by a node in the pool that has not caught up, and a
+  // commitment it has not seen reads back as 0. A zero made the wait below
+  // finish at once, so the reveal was sent into a certain revert and then spent
+  // its whole retry budget catching up. The receipt is the block the commitment
+  // is actually in, and no node can disagree with it.
+  // Found 2026-08-13, when the first miner outside this machine hit it.
+  const cb = Number(commitRc.blockNumber);
+  const rc = await reveal(ia, provider, { tokenId, answerBytes, salt, cb });
   console.log(`\n✓✓✓ CLAIMED Angel No. ${tokenId} to ${wallet.address}`);
   console.log(`    tx ${rc.hash}`);
   const meta = JSON.parse(Buffer.from((await ia.tokenURI(tokenId)).split(",")[1], "base64").toString("utf8"));
