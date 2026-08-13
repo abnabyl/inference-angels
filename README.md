@@ -7,9 +7,17 @@ network fee and nothing else.
 There is no required model, no required program, and no minimum hardware. Use
 whatever you like. The puzzle does not know what you used and does not care.
 
-> **STATUS: NOT DEPLOYED YET.** The contract is not on a public network today.
-> When it is, a file named `corpus/v3/deploy.json` will appear here with the
-> contract address and the network address in it. Everything else works now.
+> **LIVE.** Deployed to Robinhood Chain on 13 August 2026.
+>
+> | | |
+> |---|---|
+> | contract | `0xD982d8F175BD50B976F4Ad90562c9e38200091f9` |
+> | chain id | 4663 |
+> | network | `https://rpc.mainnet.chain.robinhood.com` |
+>
+> `corpus/v3/deploy.json` in this folder carries all of it, so the claiming tool
+> finds the chain with nothing typed in. 333 angels were held back before launch.
+> The other 7,444 are waiting.
 
 ---
 
@@ -109,10 +117,15 @@ Every angel carries a verse from the Douay-Rheims Bible in its description.
 node scripts/verify-corpus.js
 ```
 
-That recomputes a fingerprint over every published puzzle file. At launch the
-same fingerprint is fixed on the blockchain. Nobody can change it after that.
-Set `RPC` and `CONTRACT` and the same command compares the two. A match proves
-the puzzles you hold are the ones the contract sealed.
+That recomputes a fingerprint over every published puzzle file. The same
+fingerprint is fixed on the blockchain and nobody can change it. Compare the two
+yourself:
+
+```bash
+RPC=https://rpc.mainnet.chain.robinhood.com CONTRACT=0xD982d8F175BD50B976F4Ad90562c9e38200091f9 node scripts/verify-corpus.js
+```
+
+A match proves the puzzles you hold are the ones the contract sealed.
 
 The claiming tool is short. Read it. It never sends your key anywhere. It signs
 two transactions on your own machine.

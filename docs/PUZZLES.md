@@ -144,9 +144,8 @@ actually solve it.
 node scripts/verify-corpus.js
 ```
 
-That recomputes a fingerprint over every published puzzle file. At launch the
-same fingerprint is fixed on the blockchain and can never be changed again. Set
-`RPC` and `CONTRACT` and the same command compares the two:
+That recomputes a fingerprint over every published puzzle file. The same
+fingerprint is fixed on the blockchain and can never be changed. Compare the two:
 
 ```bash
 RPC=<network address> CONTRACT=<contract address> node scripts/verify-corpus.js

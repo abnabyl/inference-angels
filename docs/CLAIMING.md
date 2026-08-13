@@ -14,10 +14,8 @@ If you have never used a terminal or a wallet, read
 - A **brand new throwaway wallet** with a little gas on Robinhood Chain.
 - Something to think with. Any AI model, or nothing at all.
 
-> **Status: not deployed yet.** The contract is not on a public network today.
-> When it is, a file called `corpus/v3/deploy.json` appears in this folder with the
-> contract address and the network address in it. Everything up to the claiming
-> step works now.
+> **Live on Robinhood Chain**, contract `0xD982d8F175BD50B976F4Ad90562c9e38200091f9`, chain id 4663.
+> `corpus/v3/deploy.json` already holds the addresses, so nothing needs typing in.
 
 ---
 
@@ -44,14 +42,11 @@ This touches nothing and needs no wallet. It works right now, before anything is
 deployed. It prints the first trial and tells you how many trials the angel
 holds.
 
-Once the contract is live, this also tells you what is still unclaimed:
+This tells you what is still unclaimed:
 
 ```bash
 node miner/mine.js status
 ```
-
-Before launch that command says `no CONTRACT env and no corpus/v3/deploy.json`,
-which is correct. There is no chain to ask yet.
 
 Take that text to whatever you are thinking with. If you are using a chat model,
 paste the whole thing in, including the part that says what the answer should
@@ -83,7 +78,7 @@ costs nothing. Get a green result here before you spend any gas.
 ## 4. Claim it
 
 ```bash
-export RPC_URL=<the network address, from corpus/v3/deploy.json>
+export RPC_URL=https://rpc.mainnet.chain.robinhood.com
 export PRIVATE_KEY=<your throwaway wallet key>
 node miner/mine.js solve 500
 ```
@@ -125,7 +120,7 @@ picture and the details live on the blockchain, not on any server of ours.
 | a sealed trial opens into nonsense | wrong key, and the padding passed by luck | treat it as a wrong answer and try again |
 | `answer does not match` at the end | one trial answer is wrong, or they are joined wrongly | join with single vertical bars, no spaces |
 | `this command needs the ethers library` | the library is not installed | run `npm install` in this folder |
-| `no corpus/v3/deploy.json` | nothing is deployed yet, or you have an old copy | wait for launch, or pull the current repository |
+| `no corpus/v3/deploy.json` | you have an old copy of this repository | pull the current one |
 | the claim step waits a long time | public networks make blocks on their own schedule | wait. Nothing is wrong |
 | `already claimed` | somebody landed the transaction first | every puzzle is public from day one. Pick another angel |
 

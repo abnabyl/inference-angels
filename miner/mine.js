@@ -29,7 +29,20 @@ async function eth() {
 }
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const RPC = process.env.RPC_URL || "http://127.0.0.1:8545";
+
+// corpus/v3/deploy.json ships with this repository and names the live chain.
+// Read it. RPC_URL still wins when it is set, for anyone pointing at their own
+// node or a local chain.
+//
+// This used to default straight to local anvil, so the first command a newcomer
+// runs, `mine.js status`, talked to a machine that was not there and failed with
+// "could not decode result data". Found on launch day, 2026-08-13.
+function deployFile() {
+  const f = path.join(ROOT, "corpus", "v3", "deploy.json");
+  return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null;
+}
+const DEPLOY = deployFile();
+const RPC = process.env.RPC_URL || DEPLOY?.rpc || "http://127.0.0.1:8545";
 const sha = (s) => createHash("sha256").update(s, "utf8").digest("hex");
 const bandOf = (id) => Math.ceil(id / 101);
 
@@ -47,8 +60,7 @@ const ABI = [
 
 function contractAddress() {
   if (process.env.CONTRACT) return process.env.CONTRACT;
-  const f = path.join(ROOT, "corpus", "v3", "deploy.json");
-  if (fs.existsSync(f)) return JSON.parse(fs.readFileSync(f, "utf8")).contract;
+  if (DEPLOY?.contract) return DEPLOY.contract;
   throw new Error("no CONTRACT env and no corpus/v3/deploy.json");
 }
 

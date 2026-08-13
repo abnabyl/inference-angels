@@ -2,6 +2,8 @@
 
 You are being asked to claim an Inference Angel. This file tells you everything you need. Read it fully before you start.
 
+**Live on Robinhood Chain.** Contract `0xD982d8F175BD50B976F4Ad90562c9e38200091f9`, chain id 4663. `corpus/v3/deploy.json` holds the addresses.
+
 ## What this is
 
 7,777 angels on Robinhood Chain. Each is locked behind one to four puzzles, called trials. Solve them all and you may claim that angel. It is free apart from gas.
@@ -104,7 +106,7 @@ SHA-256 that, in lower-case hex. That is what you submit. Check it against `corp
 ## Claiming
 
 ```
-export RPC_URL=<from corpus/v3/deploy.json>
+export RPC_URL=https://rpc.mainnet.chain.robinhood.com
 export PRIVATE_KEY=<a throwaway wallet key>
 node miner/mine.js solve <tokenId>
 ```
