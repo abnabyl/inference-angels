@@ -17,9 +17,11 @@ import path from "node:path";
 import readline from "node:readline";
 import { createHash, createDecipheriv } from "node:crypto";
 import { fileURLToPath } from "node:url";
-// ethers is loaded ONLY by the commands that touch the chain, so `show` and
-// `check` work in a fresh clone with nothing installed. The README promises
-// you can read a puzzle with no setup; this is what keeps that true.
+// ethers is loaded ONLY by the commands that touch the chain, so `show` works in
+// a fresh clone with nothing installed, and `check` works right up to its last
+// step. The README promises you can read a puzzle with no setup; this is what
+// keeps that true. The last step of `check` compares your answer against the
+// published hash, and that needs keccak256, which Node does not have of its own.
 let _eth = null;
 async function eth() {
   if (_eth) return _eth;
@@ -142,7 +144,16 @@ async function cmdCheck(tokenId, flags) {
   if (!answers) { console.log("\n  stopped.\n"); return; }
   const ans = finalAnswer(tokenId, answers);
   console.log(`\n  final answer : ${ans}`);
-  const oc = await onchainHash(tokenId, ans);
+  // Everything above this line is plain arithmetic and needs nothing installed.
+  // The comparison below does. If the library is missing, say so and keep the
+  // answer, instead of failing and throwing away the work.
+  let oc;
+  try { oc = await onchainHash(tokenId, ans); }
+  catch {
+    console.log("\n  That is your answer. To compare it against the published hash,");
+    console.log("  run  npm install  in this folder, then run this command again.\n");
+    return;
+  }
   console.log(`  on-chain form: ${oc}`);
   const seedFile = path.join(ROOT, "corpus", "v3", "seeding", `band-${String(bandOf(tokenId)).padStart(2, "0")}-hashes.json`);
   if (fs.existsSync(seedFile)) {
