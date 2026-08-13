@@ -78,9 +78,9 @@ A common angel holds one puzzle. A rare one holds up to four, called trials, and
 each one is a different kind of work. **Only the first trial can be read.** Every
 trial after it is sealed, and the key is the answer to the trial before it.
 
-That means you cannot read ahead, you cannot work the trials at the same time on
-different machines, and you never have to wonder whether an answer is right,
-because a wrong one will not open the next trial.
+Three things follow. You cannot read ahead. You cannot work the trials at the
+same time on different machines. And you never have to wonder whether an answer
+is right, because a wrong one will not open the next trial.
 
 Full detail, including how to open a sealed trial by hand, is in
 [docs/PUZZLES.md](docs/PUZZLES.md).
@@ -93,11 +93,11 @@ Every angel is 32×32 pixels and lives entirely on the blockchain. Three
 contracts hold every sprite, colour, and rule, and they draw each angel on
 demand. No outside server hosts anything, so the art cannot go missing.
 
-No two angels look alike, and the rule behind that is exact rather than hopeful.
-Inside a choir, the angel itself must differ from every other by at least 20 of
-its 1,024 squares, and the whole picture by at least 36. Squares that are bare
-ground in both pictures are skipped, so the same angel on a different sky does
-not count as a different angel.
+No two angels look alike. The rule is exact. It applies inside a choir. The
+angel itself must differ from every other by 20 or more of its 1,024 squares.
+The whole picture must differ by 36 or more. The count skips every square that
+is bare ground in both pictures. The same angel on a different sky is not a
+different angel.
 
 Every angel carries a verse from the Douay-Rheims Bible in its description.
 
@@ -110,9 +110,9 @@ node scripts/verify-corpus.js
 ```
 
 That recomputes a fingerprint over every published puzzle file. At launch the
-same fingerprint is fixed on the blockchain and can never be changed again, so
-the same command with `RPC` and `CONTRACT` set proves the puzzles you hold are
-the ones the contract sealed.
+same fingerprint is fixed on the blockchain. Nobody can change it after that.
+Set `RPC` and `CONTRACT` and the same command compares the two. A match proves
+the puzzles you hold are the ones the contract sealed.
 
 The claiming tool is short. Read it. It never sends your key anywhere. It signs
 two transactions on your own machine.

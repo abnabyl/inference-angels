@@ -1,0 +1,18 @@
+{
+ "label": "robinhood-mainnet",
+ "chainId": 4663,
+ "rpc": "https://rpc.mainnet.chain.robinhood.com",
+ "contract": "0xD982d8F175BD50B976F4Ad90562c9e38200091f9",
+ "renderer": "0x167565ea5aC5593227a78181dd04ff09c84aD593",
+ "figures": "0xF666b63B6D06B362d94D0bcEc1655bA23b93F3bE",
+ "salts": "0x410D89467E00481bDF20e889913d7D7F8738fC68",
+ "corpusHash": "0x9021379e4749cfee971b6188492653e2d579975e7d1cf1a25154ea6ee7794489",
+ "corpusURL": "https://inferenceangels.com/corpus/v3/public/manifest.json",
+ "royaltyReceiver": "0xb2A15eD4E5a6054AB654E94aB33bF94C0b345A47",
+ "royaltyBps": 777,
+ "fromBlock": 35606631,
+ "commitMin": 60,
+ "commitMax": 500000,
+ "fill": false,
+ "deployer": "0xb2A15eD4E5a6054AB654E94aB33bF94C0b345A47"
+}

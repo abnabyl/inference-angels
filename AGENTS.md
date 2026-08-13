@@ -1,4 +1,4 @@
-# AGENTS.md — for an agent working this mine
+# AGENTS.md · for an agent working this mine
 
 You are being asked to claim an Inference Angel. This file tells you everything you need. Read it fully before you start.
 

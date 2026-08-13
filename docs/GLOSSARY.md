@@ -36,7 +36,10 @@ cannot be changed. Ours holds the answer hashes and hands out the angels.
 cents here. Claiming is free from us. Gas is the only thing you pay.
 
 **Genesis 333.** 333 angels held back before launch, spread evenly across every
-choir. They were never behind a puzzle. Everything else has to be earned.
+choir. They were never behind a puzzle. Everything else has to be earned. They
+are minted to the address that receives the royalty, and the wallet that ran the
+deployment keeps none of them. `isGenesis(tokenId)` on the contract tells you
+whether any given angel is one of them.
 
 **Hash.** A fingerprint of a piece of text. The same text always gives the same
 fingerprint. Change one letter and the fingerprint changes completely. You

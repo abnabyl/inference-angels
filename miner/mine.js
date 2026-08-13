@@ -173,15 +173,35 @@ async function cmdSolve(tokenId, flags) {
   await (await ia.commit(commitment)).wait();
   const minAge = Number(await ia.commitMinBlocks());
   const cb = Number(await ia.commitBlock(commitment));
-  process.stdout.write(`  waiting ${minAge} blocks... `);
+  // Wait past the minimum, not exactly to it. Public endpoints sit behind a pool
+  // of nodes at slightly different heights: eth_blockNumber can answer from one
+  // that is ahead while estimateGas runs on one that is behind, which then sees
+  // the commitment as too young and reverts. A few blocks of margin costs
+  // seconds and removes the race.
+  const MARGIN = 3;
+  process.stdout.write(`  waiting ${minAge} blocks (plus ${MARGIN} for safety)... `);
   let stalls = 0;
   for (;;) {
-    if ((await provider.getBlockNumber()) >= cb + minAge) break;
+    if ((await provider.getBlockNumber()) >= cb + minAge + MARGIN) break;
     await new Promise((r) => setTimeout(r, 500));
     if (++stalls % 6 === 0) await provider.send("anvil_mine", ["0x1"]).catch(() => {});
   }
   console.log("opening it and claiming...");
-  const rc = await (await ia.mint(tokenId, answerBytes, salt)).wait();
+  // And if a lagging node still refuses, wait and ask again. The commitment is
+  // already on chain and stays good for commitMaxBlocks, so retrying is free.
+  const TOO_YOUNG = "0x99b0f4c3";
+  let rc;
+  for (let attempt = 1; ; attempt++) {
+    try {
+      rc = await (await ia.mint(tokenId, answerBytes, salt)).wait();
+      break;
+    } catch (e) {
+      const tooYoung = String(e?.data ?? e?.info?.error?.data ?? "").startsWith(TOO_YOUNG);
+      if (!tooYoung || attempt >= 10) throw e;
+      console.log(`  the node still calls the commitment too young (try ${attempt}). Waiting 5s...`);
+      await new Promise((r) => setTimeout(r, 5000));
+    }
+  }
   console.log(`\n✓✓✓ CLAIMED Angel No. ${tokenId} to ${wallet.address}`);
   console.log(`    tx ${rc.hash}`);
   const meta = JSON.parse(Buffer.from((await ia.tokenURI(tokenId)).split(",")[1], "base64").toString("utf8"));

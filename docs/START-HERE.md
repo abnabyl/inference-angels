@@ -13,10 +13,10 @@ There are 7,777 pictures of angels. Each one is locked behind a puzzle. Solve
 the puzzle and the picture is yours to keep. It is free. Nobody can buy one from
 us, because we are not selling any.
 
-The puzzles are long rather than tricky. Most of them ask you to follow a list of
-exact steps, or to search a list of 6,000 words for the one word that fits. A
-person can do this. It just takes a while. A computer program does it in
-seconds, and an AI model can write that program for you.
+The puzzles are long rather than tricky. Most ask you to follow a list of exact
+steps. Others ask you to search a list of 6,000 words for the one word that
+fits. A person can do this. It just takes a while. A program does it in seconds.
+An AI model can write that program for you.
 
 That is the whole idea. The angels go to people who did the work.
 
@@ -30,9 +30,9 @@ which stands for large language model.
 
 You type a question. It writes an answer. That is all it does.
 
-It is useful here because our puzzles involve fiddly, repetitive work: take a
-word, turn each letter into a number, add them up, look up the result in a list,
-do it again. An AI model is good at two things you need:
+The puzzles need slow, repeating work. Take a word. Turn each letter into a
+number. Add them up. Look up the result in a list. Do it again. An AI model is
+good at two things you need:
 
 1. Reading a puzzle written in English and understanding what it is asking.
 2. Writing a small program that does the fiddly part for you.

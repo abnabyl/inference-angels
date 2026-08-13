@@ -64,8 +64,8 @@ The real thing swaps the five words for the published 6,000 and keeps the word
 that matches. That is a five-line program. If you do not write programs, paste
 the puzzle into a chat model and ask it to write one for you. It will.
 
-The prefixes get longer as the angels get rarer, from four hex digits low down
-to fourteen at the top, so that exactly one word can ever match.
+The prefixes get longer as the angels get rarer. They run from four hex digits
+low down to fourteen at the top. That way exactly one word can ever match.
 
 ---
 
@@ -102,8 +102,7 @@ Every sealed trial also carries a `hint` field that spells out that exact text,
 so you do not have to trust this page.
 
 **Check that what comes out reads as English.** A wrong key usually fails with a
-padding error, but roughly one time in 256 it returns nonsense without
-complaining.
+padding error. About one time in 256 it returns nonsense and no error at all.
 
 ---
 
