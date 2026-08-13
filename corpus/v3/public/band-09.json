@@ -1,0 +1,1214 @@
+[
+ {
+  "tokenId": 809,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Written in the margin of a psalter, in a hand that is not the scribe's:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    yhky fvfmo hoestc tno kioqd ljfywe k mabaecy axi oxj lkrp bjmorbows k hidd uxieb jvowy vfmz\n\nThe answer is the recovered text, lower-case, single spaces.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 810,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "On a strip of vellum folded inside the binding, found when the cover was lifted:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    arval  ->  2b6e15ec77528bdd60e3adec128b23c5be4c824adbbf8c89cdb23cc5ec0a83e4\n    unkirk  ->  b17aea4fcadcc1c5fb6800adcc176c0ceda866fe6818a030c2483644e59b913d\n    activist  ->  ebdbb2217b3f6398b4325ee5f4f0bb07c612bf497279e4f77268a8be20f59999\n    gurgoyle  ->  98100cdaed4dc508b0e59f2b51aecdf1c0f9b74018da77495abcdc825eabc0d3\n    leonurus  ->  4ec9f09e3c7ba3d091c6686562da186c426acd2a4d1f63b0b590ce0a6be106a7\n    democrat  ->  62a3de3d7216c77e8f83424ec0aa466baab3c7086891eea34fdb4966e7a80ef0\n\nWork out which steps were used and in what order, then apply the same rule to:  anacard\n\nThe answer is what comes out.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 811,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nThe image of angel No. 1212 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 16, column 18\n    row 9, column 10\n    row 1, column 7\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"811|key|0\".\n\n    GCKGykOIiw9QdSF84y94fOG8IW8J4KAu7lfCt7Zqyak=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 812,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 4 letters. Nothing else is hidden. Find the word.\n\n    mheaokbeicvgersmtlroeaoordgj\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"812|key|0\".\n\n    juzDr6TZ/qkLe5sLmFTykwErquol1KMtgiD1CwqdgyEqq8DTXpe+nbU4lQ2VMUiQ\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 813,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On a strip of vellum folded inside the binding, found when the cover was lifted:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 6 letters. Nothing else is hidden. Find the word.\n\n    uvpqxeoavmgftryxlmgiqbmsjanhgtonfbicmtukjpl\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"813|key|0\".\n\n    aSZ6QovNbUgL0Ttw0t7wunB0YMIUpkYtkAuNg+od89c=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 814,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 5 letters. Nothing else is hidden. Find the word.\n\n    osplrxpiymweglxbaqvxmnwtny\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"814|key|0\".\n\n    k8lXit8UnCUAjIpn+QsxB5vfIsGcbML7TtFWZ2CRWw0=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 815,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Carved beneath the sill of the crypt window, below the water line:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    hgduj blex dyrzpqv puhcx ypho hhwshq puhcx olls lmg zmh hzwngplm jfzuor hgduj eollh hhwshq puhcx iwzpp\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 816,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nThe image of angel No. 7502 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 4, column 3\n    row 10, column 0\n    row 17, column 30\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"816|key|0\".\n\n    H+KiuZDv+WSrMViDxNbUo5gUCKVD9ebReHRHRdsD7dhiKaiZgQ9v4UqoQT5ZyPFF\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 817,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Cut backwards into a printing block that was never used:\n\nPART A. Start with the Greek word ἀρχάγγελος (archangel, as in St. Jude 9), whose Unicode code points are U+1F00 U+03C1 U+03C7 U+03AC U+03B3 U+03B3 U+03B5 U+03BB U+03BF U+03C2.\n    1. Compute the SHA-256 digest of the result, as lower-case hex characters.\n    2. Take the first 14 characters of the result, or all of them if it is shorter than 14.\n    3. Write the result in standard Base64. Drop the trailing = signs.\n\nTake the result of Part A.\n\n    1. Compute the SHA-256 digest of the result, as lower-case hex characters.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 818,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "In the account book of the masons' lodge, on a page otherwise given to sums:\n\nPART A. Start with the Greek word σεραφίμ (seraphim), whose Unicode code points are U+03C3 U+03B5 U+03C1 U+03B1 U+03C6 U+03AF U+03BC.\n    1. Take the SHA-256 of the result and write it in lower-case hex.\n    2. Your new value is the number of letters in the result, counting upper-case and lower-case alike. Digits and punctuation do not count.\n    3. Write the number as Roman numerals in the usual subtractive style (4 is IV, 9 is IX, 40 is XL). If it is above 3999, subtract 1, take it modulo 3999, then add 1 first.\n\nTake the result of Part A.\n\n    1. Encode the result as standard Base64 and remove any = padding from the end.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 819,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Written in the margin of a psalter, in a hand that is not the scribe's:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"jdr\"\n    the words hold 21 letters in total\n    the word lengths, in order, are 5, 8, 8\n    the SHA-256 of the finished phrase begins with 58ed57\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 820,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    lmm unbq ycjsa lteswl s qieu jwxqvj bzfb unbq fvv f pswdwxb lzzfx bgbiji i ommwq jwdwfi bzj altvw\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 821,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Cut backwards into a printing block that was never used:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"bds\"\n    the words hold 21 letters in total\n    the word lengths, in order, are 8, 8, 5\n    the SHA-256 of the finished phrase begins with 07bf12\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 822,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "On the seventh step of the tower stair, which is worn deeper than the rest:\n\nThe image of angel No. 2644 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 27, column 8\n    row 15, column 2\n    row 17, column 4\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"822|key|0\".\n\n    Cxg1Px5A/oZ1n8Nl5AfU8SoxcNr2/+LgBul6K0Fg57iZMbu4zyiU5/a9acYlcag6\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 823,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "On the seventh step of the tower stair, which is worn deeper than the rest:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with e701. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 824,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    jozj dzjjgchm svuuyr ucdhf ebhlu idvvqu luuyx hpuuy zdk dllqo zseud svtdar ucdhf vqabxtzd hfqpmia dllqo mhusc\n\nThe answer is the recovered text, lower-case, single spaces.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 825,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "Stitched into the hem of a cope, in thread a shade darker than the cloth:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 4 letters. Nothing else is hidden. Find the word.\n\n    nxbpueaesparfixcekvychw\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"825|key|0\".\n\n    8ti8wMnj0wlt+UvC54dmnwsnTVqtRSiqHtReP8s1oTSg2t0/lOQVw4i+KZxA7hr+\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 826,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"oan\"\n    the words hold 16 letters in total\n    the word lengths, in order, are 4, 7, 5\n    the SHA-256 of the finished phrase begins with 3971d9\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 827,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nPART A. Start with the Greek word φῶς (light, as it stands in St. John 1:5), whose Unicode code points are U+03C6 U+1FF6 U+03C2.\n    1. Take off all accents and breathing marks, leaving plain Greek letters. Give each its traditional numeral value and add them up. Final sigma counts the same as sigma. Everything else counts as nothing.\n    2. Convert the number to base 36. Digits run 0 to 9 and then a to z, all lower-case.\n    3. Keep the characters in the odd positions, counting the first character as position 1, and drop the rest.\n\nTake the result of Part A.\n\n    1. Take the SHA-256 of the result and write it in lower-case hex.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 828,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nPART A. Start with the Greek word φῶς (light, as it stands in St. John 1:5), whose Unicode code points are U+03C6 U+1FF6 U+03C2.\n    1. Normalise the text to Unicode NFD, so accents become separate characters.\n    2. Take the Keccak-256 of the result and write it in lower-case hex, with no 0x in front.\n    3. Take the 2nd character, the 4th, the 6th, and so on. Drop the odd-numbered ones.\n\nTake the result of Part A.\n\n    1. Hash the result with Keccak-256 (the Ethereum hash, not SHA-3). Write lower-case hex, no 0x prefix.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 829,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 3 letters. Nothing else is hidden. Find the word.\n\n    rsdpibfsmneivrxtaddrauyxr\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"829|key|0\".\n\n    Gy40XGhjjCMclMCBU0UM38naznbfANRmkRMBE04J01Q=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 830,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"rwv\"\n    the words hold 19 letters in total\n    the word lengths, in order, are 4, 8, 7\n    the SHA-256 of the finished phrase begins with c944b3\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 831,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Traced in the dust of the reliquary lid, in a hand that had time:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    sst jntpi rszcxx tzjgc xisst elpmshx jkiwn vnkiw pri tzjgc hxxd leniw kdv f aere yssiw drj kina\n\nThe answer is the recovered text, lower-case, single spaces.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 832,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    2289-4  465-6  2413-5  2462-6  3542-3  1885-2  165-2  31-6\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"832|key|0\".\n\n    WXE+pU3rOabmn3dLGBVW8tojVYCREn8/A621ilAuCKI=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 833,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 469a. Find it. The answer is that word exactly as it appears.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 834,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Carved beneath the sill of the crypt window, below the water line:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 3c6e. Find it. The answer is that word exactly as it appears.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 835,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nThe image of angel No. 565 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 6, column 1\n    row 21, column 30\n    row 19, column 7\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"835|key|0\".\n\n    rCwrKfTydv9fJiDavWuBWaK8rYeGrtBnwDone/geez0=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 836,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with f6ce. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 837,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Cut into the lintel above the north door, half worn away:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"vww\"\n    the words hold 20 letters in total\n    the word lengths, in order, are 8, 8, 4\n    the SHA-256 of the finished phrase begins with f7424f\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 838,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    5475-4  5710-3  1840-2  1116-1  4130-4  5463-4  5548-4  3486-8\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"838|key|0\".\n\n    cJF8gmFxhT3I5lZi1TnB1paMBouua46OjveWT0KqehY=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 839,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Cut backwards into a printing block that was never used:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"prd\"\n    the words hold 22 letters in total\n    the word lengths, in order, are 8, 6, 8\n    the SHA-256 of the finished phrase begins with 96ab5b\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 840,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    sheepy  ->  hsvvkb\n    vampyrum  ->  eznkbifn\n    unrust  ->  fmifhg\n    marina  ->  nzirmz\n    thienone  ->  gsrvmlmv\n    rajidae  ->  izqrwzv\n\nWork out which steps were used and in what order, then apply the same rule to:  scollop\n\nThe answer is what comes out.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 841,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    In the list of objects above, Raphael's object stands before Uriel's.\n    Michael does not carry the staff.\n    Michael does not carry the sword.\n    In the list of objects above, Michael's object stands after Gabriel's.\n    Uriel does not carry the staff.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"841|key|0\".\n\n    XRFJkOXaWGojZzcQL2bx5oAj2KbZbcexHhzjk2v/bT0=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 842,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    n cnrznrbj nxyjoxf obrbe sskyn gtkoacz rfkei xvfke ktq obrbe iooy ukrzy n boiox nqgvxyg ytr rgefkfd\n\nThe answer is the recovered text, lower-case, single spaces.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 843,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "On a slip left inside the tabernacle key box, dated but unsigned:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    ozm gsuk gxzfa znmmq ndwty tmnalz wdzjg nlwiw iiv bcw ovlm fwmkk wiw acwxcwzy tmnalz lpz opzwt\n\nThe answer is the recovered text, lower-case, single spaces.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 844,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    Michael does not carry the sword.\n    Gabriel does not carry the flame.\n    Raphael does not carry the flame.\n    In the list of objects above, Michael's object stands after Gabriel's.\n    Uriel does not carry the staff.\n    Uriel does not carry the lily.\n    Gabriel does not carry the sword.\n    In the list of objects above, Gabriel's object stands before Raphael's.\n    Raphael does not carry the staff.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"844|key|0\".\n\n    R3BPhfmWQvPPGSFuh0OCKX2Lo5jr4ql3hwtMBCklLSU=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 845,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    250-5  358-4  5157-4  687-1  3425-4  749-4  79-8\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"845|key|0\".\n\n    f6Xx1/Kq8bY8dOAAwHfA4fgZ4UruceH+92mCQ0nrwalQmXBxboOXsmDinM4C01k6\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 846,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    863-7  5006-6  39-1  1919-8  2357-2  962-1\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"846|key|0\".\n\n    jZObH80d8b7lrDtcigCpNAdRRop919d3JyWj1wbwDRY=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 847,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nThe image of angel No. 5123 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 1, column 30\n    row 28, column 22\n    row 1, column 8\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"847|key|0\".\n\n    bpz63BZGIde4/YvHMu2WczKeeziYFecQIwLOCfwOZf4=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 848,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Carved beneath the sill of the crypt window, below the water line:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    1027-2  886-6  3353-3  3299-4  4368-3  2782-2  2893-1  150-2\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"848|key|0\".\n\n    lUe9mR5r/sLIZu5VsPf+GcT2Szbz0iXRPHCSnTKyLTTa7/UWV2zxtcIQfEQVHR40\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 849,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nPART A. Start with the Greek word φῶς (light, as it stands in St. John 1:5), whose Unicode code points are U+03C6 U+1FF6 U+03C2.\n    1. Encode the result as standard Base64 and remove any = padding from the end.\n    2. Hash the result with SHA-256. Write the digest in lower-case hex.\n    3. Take the final 8 characters of the result, or all of them if it is shorter than 8.\n\nTake the result of Part A.\n\n    1. Write the result in standard Base64. Drop the trailing = signs.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 850,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "In the account book of the masons' lodge, on a page otherwise given to sums:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    eardrum  ->  zwf\n    acapnia  ->  xkr\n    unhallow  ->  mzod\n    growan  ->  idm\n    moralist  ->  lzrg\n    unshaped  ->  mskw\n\nWork out which steps were used and in what order, then apply the same rule to:  overrule\n\nThe answer is what comes out.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 851,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 5 letters. Nothing else is hidden. Find the word.\n\n    nsqutocdqsctoqhtivgximpmnlgzqbiqkwxoedbx\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"851|key|0\".\n\n    aMEx6ng5pxAjgzyvTxl8bRaxQBuaxG8E48e2GSeXTMs=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 852,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 1964. Find it. The answer is that word exactly as it appears.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 853,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "On the back of a pilgrim badge, worn almost smooth:\n\nPART A. Start with the Greek word θρόνος (throne), whose Unicode code points are U+03B8 U+03C1 U+03CC U+03BD U+03BF U+03C2.\n    1. Normalise the text to Unicode NFD, so accents become separate characters.\n    2. Take the 2nd character, the 4th, the 6th, and so on. Drop the odd-numbered ones.\n    3. Reverse the order of the characters.\n\nTake the result of Part A.\n\n    1. Hash the result with Keccak-256 (the Ethereum hash, not SHA-3). Write lower-case hex, no 0x prefix.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 854,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Carved beneath the sill of the crypt window, below the water line:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    u zhcp dhwzyvv nlh qlhyp eywlxi hpius kdni dhh wbew beupivn kxuvgm xkux juxh vibirg yzhlc iciox\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 855,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nPART A. Start with the Greek word δόξα (glory), whose Unicode code points are U+03B4 U+03CC U+03BE U+03B1.\n    1. Normalise the text to Unicode NFD, so accents become separate characters.\n    2. Hash the result with Keccak-256 (the Ethereum hash, not SHA-3). Write lower-case hex, no 0x prefix.\n    3. Keep the first 14 characters and drop the rest. If there are fewer than 14, keep all of them.\n\nTake the result of Part A.\n\n    1. Take the Keccak-256 of the result and write it in lower-case hex, with no 0x in front.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 856,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "In the account book of the masons' lodge, on a page otherwise given to sums:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    genic  ->  gizek\n    cavitate  ->  kmretmti\n    vorant  ->  ryvmzt\n    alascan  ->  mbmukmz\n    gweed  ->  gqiij\n    tornado  ->  tyvzmjy\n\nWork out which steps were used and in what order, then apply the same rule to:  troller\n\nThe answer is what comes out.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 857,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    lgvyj nopvs rlhcuz pmlcp mwrtp sljfuo fup tpep hyu h wrta blpgz eyhe jopgopik hzaszu pmlcp jtkf\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 858,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Cut backwards into a printing block that was never used:\n\nPART A. Start with the Greek word ἀρχάγγελος (archangel, as in St. Jude 9), whose Unicode code points are U+1F00 U+03C1 U+03C7 U+03AC U+03B3 U+03B3 U+03B5 U+03BB U+03BF U+03C2.\n    1. Put the text in Unicode NFD form before you go on.\n    2. Add up the Greek numeral values. First strip every accent and breathing mark, so each letter stands plain. Then give each letter its value (alpha 1, beta 2, iota 10, rho 100, and so on). Final sigma is worth the same as sigma. Anything that is not a Greek letter is worth nothing.\n    3. Convert the number to base 36. Digits run 0 to 9 and then a to z, all lower-case.\n\nTake the result of Part A.\n\n    1. Compute the SHA-256 digest of the result, as lower-case hex characters.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 859,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Cut into the lintel above the north door, half worn away:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"hbf\"\n    the words hold 19 letters in total\n    the word lengths, in order, are 4, 8, 7\n    the SHA-256 of the finished phrase begins with 6e32dd\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 860,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "On the reverse of a leaf torn from a book of hours:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    In the list of objects above, Raphael's object stands before Uriel's.\n    Uriel does not carry the flame.\n    Raphael does not carry the sword.\n    Michael does not carry the flame.\n    Uriel does not carry the staff.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"860|key|0\".\n\n    CXg3iPGcsKFhUo/lZw5vfKkfKgku2iYl5LoLkktqyI8=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 861,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "Cut backwards into a printing block that was never used:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 3 letters. Nothing else is hidden. Find the word.\n\n    bgmkrpfoyiwtwaqfnuo\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"861|key|0\".\n\n    vmMbksTKE3+2BLBiEqiQ+kPrXHJ9l6Y08AMyrH+3SIhLtrh+jBbV6VUmQ4K9thUS\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 862,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "On the reverse of a leaf torn from a book of hours:\n\nPART A. Start with the Greek word ἀρχάγγελος (archangel, as in St. Jude 9), whose Unicode code points are U+1F00 U+03C1 U+03C7 U+03AC U+03B3 U+03B3 U+03B5 U+03BB U+03BF U+03C2.\n    1. Take the Keccak-256 of the result and write it in lower-case hex, with no 0x in front.\n    2. Lower-case the whole text, then remove everything that is not a letter from a to z. Upper-case letters survive as their lower-case form; they are not dropped.\n    3. Keep the characters in the even positions, counting the first character as position 1, and drop the rest.\n\nTake the result of Part A.\n\n    1. Take the Keccak-256 of the result and write it in lower-case hex, with no 0x in front.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 863,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    yvnly bbeybeax oyynb yvnly acvnl bnmimy eeyrh favj awx tqut bbeybeax cxpeam a ofavy uwxea nhn qacwhvun\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 864,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On a strip of vellum folded inside the binding, found when the cover was lifted:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 5 letters. Nothing else is hidden. Find the word.\n\n    rqauhiljbpctuxsczowjirrnpapffq\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"864|key|0\".\n\n    6DA0csKwdO5nbwrkNc4Xpcz/J/zaffjVYdW9lWu8g2o=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 865,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "On a slip left inside the tabernacle key box, dated but unsigned:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 1b78. Find it. The answer is that word exactly as it appears.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 866,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 5a4b. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 867,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On a slip left inside the tabernacle key box, dated but unsigned:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 5 letters. Nothing else is hidden. Find the word.\n\n    wadhutpvhsfoqygzsihictrrvoaihnnsxxjdyllvp\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"867|key|0\".\n\n    1xlt4Hk0VARBQjMZr1ydGWwfKFLWd8UU/1QsS+Uk6wEtrQlygdzRe7zeeoYZ9xDV\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 868,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    175-8  2688-5  5747-6  4408-2  5024-6  1786-6  3187-5  4584-1\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"868|key|0\".\n\n    s31HSbfa/tOHvMtzxnauX8T6gM+9wvR+XOvhsEMcLwnDy1YqazhfeAIkgeXSei0P\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 869,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On a strip of vellum folded inside the binding, found when the cover was lifted:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 3 letters. Nothing else is hidden. Find the word.\n\n    nefinvyekrrfbvpxasgtanewr\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"869|key|0\".\n\n    h61tGAJKvfF8MYryvEnkTuFdufA5rxMG0Hq7oDZbUQM=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 870,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    t yaxev dxwil woxjr owbe txrggw latl ztlx tfw hfx llhgw kxexftxkk masm pzxxd ngvxk latl oxae\n\nThe answer is the recovered text, lower-case, single spaces.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 871,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "Stitched into the hem of a cope, in thread a shade darker than the cloth:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"ain\"\n    the words hold 21 letters in total\n    the word lengths, in order, are 7, 8, 6\n    the SHA-256 of the finished phrase begins with 546c33\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 872,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "Cut into the lintel above the north door, half worn away:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    Michael does not carry the staff.\n    Gabriel does not carry the flame.\n    In the list of objects above, Michael's object stands after Gabriel's.\n    Uriel does not carry the staff.\n    Uriel does not carry the flame.\n    Raphael does not carry the sword.\n    Uriel does not carry the lily.\n    Raphael does not carry the staff.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"872|key|0\".\n\n    6RqpfsZI2hiW02ogzgtI0OEh/+61+M5xGcQUrmPVkgg=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 873,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Stitched into the hem of a cope, in thread a shade darker than the cloth:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with c9b8. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 874,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Pricked into the back of an altar card, visible only against the light:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    2908-8  2172-5  849-2  3912-5  2014-7  2295-4  2664-3  3100-6\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"874|key|0\".\n\n    fKa/nIAw1q/YIR4gBjifmRIO+B5ZWxwKnYPW4wBVEOM=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 875,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nPART A. Start with the Greek word θρόνος (throne), whose Unicode code points are U+03B8 U+03C1 U+03CC U+03BD U+03BF U+03C2.\n    1. Encode the result as standard Base64 and remove any = padding from the end.\n    2. Apply the Atbash cipher to the lower-case letters: a becomes z, b becomes y, and so on. Leave anything else alone.\n    3. Keep the last 9 characters and drop the rest. If there are fewer than 9, keep all of them.\n\nTake the result of Part A.\n\n    1. Take the SHA-256 of the result and write it in lower-case hex.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 876,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 3 letters. Nothing else is hidden. Find the word.\n\n    unnnjycqmonesqutcnlqlyhu\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"876|key|0\".\n\n    Qar5Q0KFCVG93SRrkWqsRVeBh5ZGoN6Z9nCOYet6MSQ=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 877,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "On the reverse of a leaf torn from a book of hours:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    Michael does not carry the sword.\n    Michael does not carry the staff.\n    Gabriel does not carry the sword.\n    In the list of objects above, Raphael's object stands before Uriel's.\n    Gabriel does not carry the staff.\n    Gabriel does not carry the lily.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"877|key|0\".\n\n    Zm6oGG8IYYXNL29nJx3rO9TuAOiJM50cQWs2iwTt5OU=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 878,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    checkrow  ->  d29ya2NlaGM\n    fertil  ->  bGl0cmVm\n    justice  ->  ZWNpdHN1ag\n    asaron  ->  bm9yYXNh\n    inwardly  ->  eWxkcmF3bmk\n    encup  ->  cHVjbmU\n\nWork out which steps were used and in what order, then apply the same rule to:  airlift\n\nThe answer is what comes out.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 879,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    Michael does not carry the lily.\n    Gabriel does not carry the lily.\n    In the list of objects above, Michael's object stands before Gabriel's.\n    Raphael does not carry the sword.\n    Uriel does not carry the staff.\n    In the list of objects above, Raphael's object stands before Uriel's.\n    Uriel does not carry the flame.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"879|key|0\".\n\n    eC+ybMyDEn3frolXG40grUR9vSE8OD13xDqNSrySnJs=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 880,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    pervious  ->  999b28e\n    mackins  ->  013bba9\n    sunfast  ->  3107d89\n    thoracic  ->  ebb2543\n    norseler  ->  28932d7\n    isthmus  ->  59d7981\n\nWork out which steps were used and in what order, then apply the same rule to:  eardrum\n\nThe answer is what comes out.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 881,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    k pxdl lkvic sdb rkoen rngfrhd otibcn gwkg rsgn kas dut bvkoe lkvic sdb bco sakzt lrhsqt yat gnimubka\n\nThe answer is the recovered text, lower-case, single spaces.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 882,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    3977-5  4649-3  1935-1  4797-4  4971-3  148-3  5180-5  1441-1\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"882|key|0\".\n\n    M8osZI7XxDlLY47PhkEjFzcrRmSKOssrIuWwOnBEidk=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 883,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"ofe\"\n    the words hold 18 letters in total\n    the word lengths, in order, are 6, 5, 7\n    the SHA-256 of the finished phrase begins with 972c1c\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 884,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "On the seventh step of the tower stair, which is worn deeper than the rest:\n\nThe image of angel No. 3788 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 4, column 18\n    row 30, column 18\n    row 22, column 9\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"884|key|0\".\n\n    zTxcNUaTUjW9xpWnSzzrvHfHlctlWE0xS/zZlnfkriQ=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 885,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Chalked on the wall behind the organ, where nobody sweeps:\n\nThe image of angel No. 5115 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 12, column 1\n    row 18, column 10\n    row 22, column 7\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"885|key|0\".\n\n    upStMITzPAa73SmCoM+JQtUU7TVq/IOSZrgZJYVKkN4=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 886,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Traced in the dust of the reliquary lid, in a hand that had time:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    shdfk koyo ozrkqqg m ewqkr gmrqq czd tudzp zbp z txzaq qsydandfe svms tudzp asknbp svq goduses\n\nThe answer is the recovered text, lower-case, single spaces.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 887,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Written in the margin of a psalter, in a hand that is not the scribe's:\n\nThe image of angel No. 6546 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 14, column 10\n    row 4, column 8\n    row 15, column 26\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"887|key|0\".\n\n    OgA4bSeH7/p51M3yXPHrvjtaoVmGvfLJ7nZkUKol6WK6RTsc3gmbo5MQmN2b1AjR\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 888,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Traced in the dust of the reliquary lid, in a hand that had time:\n\nThe image of angel No. 6659 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 5, column 29\n    row 18, column 7\n    row 16, column 17\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"888|key|0\".\n\n    SGZkLWu9ww5kq3JMSCcnzfW04VYKQh5WGToWLHJBAcE=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 889,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "On the tympanum, under the plaster that was struck off in the restoration:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    jqdwt kfho hjtsor yczy akfhd gzxtic jqdwt kfho fic yczy nstid pzdun dazqd qdng ajanwz smvs hdsd\n\nThe answer is the recovered text, lower-case, single spaces.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 890,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"pbw\"\n    the words hold 23 letters in total\n    the word lengths, in order, are 7, 8, 8\n    the SHA-256 of the finished phrase begins with c233b8\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 891,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    5155-1  248-1  2290-3  5146-1  3857-3  3533-4  1213-4\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"891|key|0\".\n\n    K1FWYlrm9mPU93zbuyGCKiSuESvSz8mNsHF92HRdKZA=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nIt was not meant to be easy. It was meant to be kept."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 892,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "Inked on the flyleaf of a book of martyrs, upside down:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    sabaist  ->  c2FiYWlzdA\n    centrad  ->  Y2VudHJhZA\n    axmaking  ->  YXhtYWtpbmc\n    aglaspis  ->  YWdsYXNwaXM\n    unoared  ->  dW5vYXJlZA\n    inflatus  ->  aW5mbGF0dXM\n\nWork out which steps were used and in what order, then apply the same rule to:  barad\n\nThe answer is what comes out.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 893,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "On the seventh step of the tower stair, which is worn deeper than the rest:\n\nThe image of angel No. 6772 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 10, column 2\n    row 27, column 19\n    row 18, column 13\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"893|key|0\".\n\n    NZf7NNaXMwxv6UiRWOXb08hlFm8VAhLQKCoNLsWvBm4=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 894,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "Carved beneath the sill of the crypt window, below the water line:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 6 letters. Nothing else is hidden. Find the word.\n\n    gqotqshdeejooxbmtbeuqpfrsnvegyiuuswaccfteequm\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"894|key|0\".\n\n    2DbhBMKwut6teJdV9CCyeBcdpwxbikjx41dOPFoFRWoyfE2nU58MyPynxXSZCqZn\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 895,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "cipher",
+    "statement": "Cut backwards into a printing block that was never used:\n\nThe text below was enciphered with a Vigenere cipher. The key is 3 lower-case letters long and repeats from the start. Spaces were left alone and were not counted when stepping through the key. Recover the original text.\n\n    y orclrcnn mlolo dfa fcev uedfex cropu bgrop wxb w fcev yjcuabq kxc srcav zapmno cropu bgrop\n\nThe answer is the recovered text, lower-case, single spaces.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 896,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "Cut backwards into a printing block that was never used:\n\nPART A. Start with the Greek word ἀρχάγγελος (archangel, as in St. Jude 9), whose Unicode code points are U+1F00 U+03C1 U+03C7 U+03AC U+03B3 U+03B3 U+03B5 U+03BB U+03BF U+03C2.\n    1. Write the result in standard Base64. Drop the trailing = signs.\n    2. Lower-case the whole text, then remove everything that is not a letter from a to z. Upper-case letters survive as their lower-case form; they are not dropped.\n    3. Take the 1st character, the 3rd, the 5th, and so on. Drop the even-numbered ones.\n\nTake the result of Part A.\n\n    1. Hash the result with Keccak-256 (the Ethereum hash, not SHA-3). Write lower-case hex, no 0x prefix.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 897,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "rule",
+    "statement": "On the reverse of a leaf torn from a book of hours:\n\nA hidden rule turns one piece of text into another. The same rule was used every time, and it is built from exactly 2 of the steps listed below, each used at most once, applied in some order.\n\nThe steps it can be built from:\n\n    sha256    take the SHA-256, written as lower-case hex\n    keccak    take the Keccak-256, written as lower-case hex with no 0x\n    letters   lower-case it, then keep only the letters a to z\n    reverse   reverse the order of the characters\n    atbash    Atbash the lower-case letters (a becomes z, b becomes y)\n    head      keep the first N characters (N is between 4 and 16)\n    tail      keep the last N characters (N is between 4 and 16)\n    rot13     ROT13 the lower-case letters\n    base64    encode as standard Base64 with the = padding removed\n    evens     keep the 1st, 3rd, 5th characters and so on\n    odds      keep the 2nd, 4th, 6th characters and so on\n\nWorked examples:\n\n    proenzym  ->  cbal\n    cobwork  ->  pobx\n    odacidae  ->  bnvn\n    postal  ->  cfn\n    deiform  ->  qvbz\n    seton  ->  fga\n\nWork out which steps were used and in what order, then apply the same rule to:  mallein\n\nThe answer is what comes out.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 898,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 4 letters. Nothing else is hidden. Find the word.\n\n    rdkyaagxnpgesgeaoonwmysqeoserrpt\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"898|key|0\".\n\n    wZthYLaYH0MmlbweeL06t0jRJj3IYiavepDSbiOZdAE=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe rest was left to the diligent."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 899,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "lattice",
+    "statement": "On a slip left inside the tabernacle key box, dated but unsigned:\n\nEach of these 4 angels carries exactly one of these 4 objects, and no two carry the same one.\n\n    Angels : Michael, Gabriel, Raphael, Uriel\n    Objects: lily, sword, staff, flame\n\n    Gabriel does not carry the sword.\n    Michael does not carry the flame.\n    Uriel does not carry the staff.\n    Michael does not carry the sword.\n    Gabriel does not carry the lily.\n    Raphael does not carry the flame.\n    Uriel does not carry the flame.\n    Michael does not carry the lily.\n    Uriel does not carry the sword.\n\nExactly one arrangement fits every line. Write it as name:object pairs, in the order the angels are listed above, all lower-case, separated by commas and nothing else.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"899|key|0\".\n\n    NpWHFkz22RoKcpGogyhq0CL3Eee56KxGWriCj5qTmRM=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 900,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hidden",
+    "statement": "On the underside of a bell, above the founder's mark:\n\nOne ordinary English word is buried in the letters below. Its letters sit at a fixed spacing, in order, starting somewhere in the first 6 letters. Nothing else is hidden. Find the word.\n\n    akgcpnoxargodlmiueqjkssqpvbpqerpjlxnxijyuwesj\n\nThe answer is that word.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"900|key|0\".\n\n    1Kkn5YhCpnDx98ZC7ThO4e9E1iCWWj4owwiCXku0w5s=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 901,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "chain",
+    "statement": "On a slip left inside the tabernacle key box, dated but unsigned:\n\nPART A. Start with the Greek word σεραφίμ (seraphim), whose Unicode code points are U+03C3 U+03B5 U+03C1 U+03B1 U+03C6 U+03AF U+03BC.\n    1. Take off all accents and breathing marks, leaving plain Greek letters. Give each its traditional numeral value and add them up. Final sigma counts the same as sigma. Everything else counts as nothing.\n    2. Convert the number to base 36. Digits run 0 to 9 and then a to z, all lower-case.\n    3. Apply the Atbash cipher to the lower-case letters: a becomes z, b becomes y, and so on. Leave anything else alone.\n\nTake the result of Part A.\n\n    1. Hash the result with Keccak-256 (the Ethereum hash, not SHA-3). Write lower-case hex, no 0x prefix.\n\nWrite this angel's number, then a vertical bar, then the result, with nothing between them. Take the SHA-256 of that and write it in lower-case hex. This is the answer.\n\nUnless a step says otherwise, treat text as Unicode NFC and encode it as UTF-8 before hashing. Numbers are ordinary base-10 integers.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 902,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with e789. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 903,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "On the reverse of a leaf torn from a book of hours:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"bem\"\n    the words hold 18 letters in total\n    the word lengths, in order, are 6, 5, 7\n    the SHA-256 of the finished phrase begins with a60e79\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 904,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Cut into the lintel above the north door, half worn away:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 04bb. Find it. The answer is that word exactly as it appears.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 905,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "relic",
+    "statement": "Scratched into the lead of the third lancet, where the glazier signed his work:\n\nThe image of angel No. 6190 is drawn by the contract itself, so every square of it is fixed and public. Its picture is 32 squares across and 32 down. Rows are numbered from 0 at the top. Columns are numbered from 0 at the left.\n\nRead the colour of these squares, in this order:\n\n    row 10, column 18\n    row 2, column 5\n    row 21, column 2\n\nWrite each colour as its six lower-case hex digits with no # in front. Join them together with nothing between them.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"905|key|0\".\n\n    /HhxYnZNqAB4JvGt/VxfTj6Xwwgshw6/YxC82p4ohZc=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nThe careless will read this and pass on."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 906,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "ottendorf",
+    "statement": "On the lead seal of a document whose parchment has been lost:\n\nA line of number pairs was left with no key. The book is the published word list, numbered from 1 at the top.\n\nIn each pair the first number picks a word and the second picks a letter inside that word, counting from 1.\n\n    4588-4  4999-5  3334-7  903-1  4069-2  3677-1\n\nRead the letters in order. The answer is the word they spell.\n\nWhat you have found is not the answer. It is the key.\n\nTake what you worked out above, exactly as described, and take its SHA-256. That is the key to the sealed line below. It is AES-256-CBC. The starting block is the first 16 bytes of the SHA-256 of \"906|key|0\".\n\n    +MDcMFXV92yWR9DK22kR8E6U5vHawWaEVHpV0JWPNWk=\n\nInside you will find four ordinary words from the published list, separated by single spaces. Those four words are the answer. If what comes out is not four readable words, your key is wrong.\n\nWhoever reads this may claim what it opens."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 907,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "Cut backwards into a printing block that was never used:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with 3614. Find it. The answer is that word exactly as it appears.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 908,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "hunt",
+    "statement": "In a letter never sent, kept between the pages of a breviary:\n\nExactly one word drawn from the published word list has a SHA-256 digest whose lower-case hex begins with cf08. Find it. The answer is that word exactly as it appears.\n\nSet down for one who would come after."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ },
+ {
+  "tokenId": 909,
+  "band": 9,
+  "trials": [
+   {
+    "n": 1,
+    "kind": "construct",
+    "statement": "On a strip of vellum folded inside the binding, found when the cover was lifted:\n\nBuild a phrase of exactly 3 words, all taken from the published word list, separated by single spaces. It must satisfy every condition:\n\n    the first letters of the words, in order, spell \"oth\"\n    the words hold 23 letters in total\n    the word lengths, in order, are 8, 8, 7\n    the SHA-256 of the finished phrase begins with ca0b08\n\nMore than one phrase may fit the first three conditions. The hash picks out one. The answer is that phrase.\n\nWhat is written plainly is soonest lost."
+   }
+  ],
+  "finalStep": "When every trial is answered, join this angel's number and all trial answers in order with vertical bars, like 41|first|second. Take the SHA-256 of that, in lower-case hex. That is what you submit."
+ }
+]

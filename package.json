@@ -1,0 +1,7 @@
+{
+  "name": "inference-angels-mine",
+  "type": "module",
+  "private": true,
+  "description": "Claim an Inference Angel. Puzzles with one exact answer, checked by one hash. No model required.",
+  "dependencies": { "ethers": "^6.17.0" }
+}
